@@ -1,0 +1,4 @@
+12345 Rayalaseema_express Nizamabad Tirupati 200 0 0
+54321 Rajadhani_express Hyderabad Delhi 150 0 0
+91544 Kacheguda_express Nizamabad Kacheguda 100 0 0
+9876 intercity kacheguda nerkher 180 0 0
